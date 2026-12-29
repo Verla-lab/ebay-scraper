@@ -1,0 +1,18 @@
+{
+  "slug": "ebay-scraper",
+  "proposed_owner": "Verla-lab",
+  "default_branch": "main",
+  "title": "eBay Scraper — Auction Listings, Bids and End Times in Python",
+  "description": "Read eBay US auctions through the Browse API. Export current bids, fixed-price options and closing times to CSV and JSON.",
+  "topics": [
+    "ebay",
+    "auctions",
+    "ebay-api",
+    "python",
+    "csv",
+    "json",
+    "open-data-tools"
+  ],
+  "status": "experimental",
+  "engineering_review": "pending"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "item_id": "v1|6|0",
+    "title": "Camera 6",
+    "ends_utc": "2026-12-29T13:15:00+00:00",
+    "bids": 3,
+    "current_bid_usd": "95.00",
+    "buy_now_usd": null
+  },
+  {
+    "item_id": "v1|1|0",
+    "title": "Camera 1",
+    "ends_utc": "2026-12-29T14:00:00+00:00",
+    "bids": 7,
+    "current_bid_usd": "82.00",
+    "buy_now_usd": "129.00"
+  },
+  {
+    "item_id": "v1|2|0",
+    "title": "Camera 2",
+    "ends_utc": "2026-12-29T16:30:00+00:00",
+    "bids": 0,
+    "current_bid_usd": null,
+    "buy_now_usd": "115.00"
+  }
+]

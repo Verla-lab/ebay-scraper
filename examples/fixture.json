@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-29T12:00:00Z",
+  "pages": [
+    {
+      "offset": 0,
+      "limit": 2,
+      "total": 4,
+      "next": "fixture-page-2",
+      "itemSummaries": [
+        {
+          "itemId": "v1|6|0",
+          "title": "Camera 6",
+          "buyingOptions": [
+            "AUCTION"
+          ],
+          "itemEndDate": "2026-12-29T13:15:00Z",
+          "bidCount": 3,
+          "currentBidPrice": {
+            "value": "95",
+            "currency": "USD"
+          }
+        },
+        {
+          "itemId": "v1|1|0",
+          "title": "Camera 1",
+          "buyingOptions": [
+            "AUCTION",
+            "FIXED_PRICE"
+          ],
+          "itemEndDate": "2026-12-29T14:00:00Z",
+          "bidCount": 7,
+          "currentBidPrice": {
+            "value": "82",
+            "currency": "USD"
+          },
+          "price": {
+            "value": "129",
+            "currency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "offset": 2,
+      "limit": 2,
+      "total": 4,
+      "itemSummaries": [
+        {
+          "itemId": "v1|2|0",
+          "title": "Camera 2",
+          "buyingOptions": [
+            "AUCTION",
+            "FIXED_PRICE"
+          ],
+          "itemEndDate": "2026-12-29T16:30:00Z",
+          "bidCount": 0,
+          "price": {
+            "value": "115",
+            "currency": "USD"
+          }
+        },
+        {
+          "itemId": "v1|4|0",
+          "title": "Camera 4",
+          "buyingOptions": [
+            "AUCTION"
+          ],
+          "itemEndDate": "2026-12-30T18:00:00Z",
+          "bidCount": 2,
+          "currentBidPrice": {
+            "value": "65",
+            "currency": "USD"
+          }
+        }
+      ]
+    }
+  ]
+}
